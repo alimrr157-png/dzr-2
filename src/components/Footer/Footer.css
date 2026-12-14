@@ -1,0 +1,16 @@
+.footer {
+  padding: 24px 32px;
+  background-color: #111827;
+  border-top: 1px solid #1f2937;
+  color: #9ca3af;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.footer__copy,
+.footer__contacts {
+  margin: 0;
+}

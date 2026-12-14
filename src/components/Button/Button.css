@@ -1,0 +1,29 @@
+.btn {
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+  border: none;
+}
+
+.btn--primary {
+  background-color: #f59e0b;
+  color: #111827;
+}
+
+.btn--primary:hover {
+  background-color: #d97706;
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: #f9fafb;
+  border: 1px solid #4b5563;
+}
+
+.btn--outline:hover {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
