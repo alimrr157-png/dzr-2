@@ -7,24 +7,25 @@
   border-bottom: 1px solid #1f2937;
 }
 
-.header__logo {
+.logo {
   font-size: 20px;
   font-weight: 800;
   color: #f59e0b;
   letter-spacing: 1px;
 }
 
-.header__nav {
+.nav {
   display: flex;
   gap: 24px;
 }
 
-.header__link {
-  color: #d1d5db;
+.nav a {
+  color: #f9fafb;
   text-decoration: none;
   font-size: 15px;
+  transition: color 0.2s ease;
 }
 
-.header__link:hover {
+.nav a:hover {
   color: #f59e0b;
 }

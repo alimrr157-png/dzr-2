@@ -1,10 +1,10 @@
-import "./Footer.css";
+import styles from "./Footer.module.css";
 
 function Footer({ copyright, contacts }) {
   return (
-    <footer className="footer" id="contacts">
-      <p className="footer__copy">{copyright}</p>
-      <p className="footer__contacts">{contacts}</p>
+    <footer className={styles.footer} id="contacts">
+      <p className={styles.copy}>{copyright}</p>
+      <p className={styles.contacts}>{contacts}</p>
     </footer>
   );
 }

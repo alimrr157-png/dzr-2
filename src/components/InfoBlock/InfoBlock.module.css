@@ -1,0 +1,19 @@
+.info {
+  padding: 56px 32px;
+  background-color: #0b0f19;
+  color: #f9fafb;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin: 0 0 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}

@@ -1,16 +1,18 @@
-import "./InfoBlock.css";
+import Card from "../Card/Card";
+import styles from "./InfoBlock.module.css";
 
 function InfoBlock({ sectionTitle, items }) {
   return (
-    <section className="info" id="info">
-      <h2 className="info__title">{sectionTitle}</h2>
-      <div className="info__grid">
+    <section className={styles.info} id="info">
+      <h2 className={styles.title}>{sectionTitle}</h2>
+      <div className={styles.grid}>
         {items.map((card) => (
-          <div key={card.id} className="info__card">
-            <h3 className="info__card-title">{card.title}</h3>
-            <p className="info__card-desc">{card.description}</p>
-            <span className="info__card-meta">{card.meta}</span>
-          </div>
+          <Card
+            key={card.id}
+            title={card.title}
+            description={card.description}
+            meta={card.meta}
+          />
         ))}
       </div>
     </section>

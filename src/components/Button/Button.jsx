@@ -1,8 +1,8 @@
-import "./Button.css";
+import styles from "./Button.module.css";
 
-function Button({ text, variant = "primary", onClick }) {
+function Button({ text, variant = "primary" }) {
   return (
-    <button className={`btn btn--${variant}`} onClick={onClick}>
+    <button className={`${styles.btn} ${styles[variant] || ""}`}>
       {text}
     </button>
   );

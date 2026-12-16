@@ -8,22 +8,22 @@
   border: none;
 }
 
-.btn--primary {
+.primary {
   background-color: #f59e0b;
   color: #111827;
 }
 
-.btn--primary:hover {
+.primary:hover {
   background-color: #d97706;
 }
 
-.btn--outline {
+.outline {
   background-color: transparent;
   color: #f9fafb;
   border: 1px solid #4b5563;
 }
 
-.btn--outline:hover {
+.outline:hover {
   border-color: #f59e0b;
   color: #f59e0b;
 }

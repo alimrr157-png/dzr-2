@@ -1,13 +1,13 @@
 import Button from "../Button/Button";
-import "./HeroBlock.css";
+import styles from "./HeroBlock.module.css";
 
-function HeroBlock({ badge, title, subtitle, buttonText, onHeroClick }) {
+function HeroBlock({ badge, title, subtitle, buttonText, variant = "primary" }) {
   return (
-    <section className="hero" id="hero">
-      <span className="hero__badge">{badge}</span>
-      <h1 className="hero__title">{title}</h1>
-      <p className="hero__subtitle">{subtitle}</p>
-      <Button text={buttonText} variant="primary" onClick={onHeroClick} />
+    <section className={styles.hero} id="hero">
+      <span className={styles.badge}>{badge}</span>
+      <h1 className={styles.title}>{title}</h1>
+      <p className={styles.subtitle}>{subtitle}</p>
+      <Button text={buttonText} variant={variant} />
     </section>
   );
 }
