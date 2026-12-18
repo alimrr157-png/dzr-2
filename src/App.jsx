@@ -1,9 +1,16 @@
+import { useState } from "react";
+import Modal from "./components/modal/modal";
+import modalStyles from "./components/Modal/modal.module.css";
+
+
 import Header from "./components/Header/Header";
 import HeroBlock from "./components/HeroBlock/HeroBlock";
 import InfoBlock from "./components/InfoBlock/InfoBlock";
 import Footer from "./components/Footer/Footer";
 
 function App() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   const navLinks = [
     { label: "Главная", href: "#hero" },
     { label: "Автопарк", href: "#info" },
@@ -41,7 +48,7 @@ function App() {
         brandName="APEX MOTORS"
         links={navLinks}
         ctaText="Запись"
-        onAction={handleAction}
+       onOpenModal={() => setIsModalOpen(true)}
       />
 
       <HeroBlock
@@ -57,7 +64,34 @@ function App() {
       <Footer
         copyright="© 2026 APEX MOTORS. Все права защищены."
         contacts="Тел: +996 (000) 00-00-00 · info@apexmotors.kg"
-      />
+      /><Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
+        <h2>Запись на тест-драйв</h2>
+        <p>Оставьте заявку, и мы подберём для вас авто.</p>
+        <form
+          className={modalStyles.form}
+          onSubmit={(e) => {
+            e.preventDefault();
+            alert("Заявка отправлена!");
+            setIsModalOpen(false);
+          }}
+        >
+          <input className={modalStyles.input} type="text" placeholder="Ваше имя" required />
+          <input className={modalStyles.input} type="tel" placeholder="+996 (___) __-__-__" required />
+          <select className={modalStyles.input}>
+            {cars.map((car) => (
+              <option key={car.id} value={car.title}>
+                {car.title}
+              </option>
+            ))}
+          </select>
+          <button className={modalStyles.submitBtn} type="submit">
+            Отправить заявку
+          </button>
+        </form>
+      </Modal>
+
+
+
     </div>
   );
 }

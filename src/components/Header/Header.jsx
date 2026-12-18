@@ -1,7 +1,7 @@
 import Button from "../Button/Button";
 import styles from "./Header.module.css";
 
-function Header({ brandName, links, ctaText }) {
+function Header({ brandName, links, ctaText, onOpenModal }) {
   return (
     <header className={styles.header}>
       <div className={styles.logo}>{brandName}</div>
@@ -14,7 +14,7 @@ function Header({ brandName, links, ctaText }) {
         ))}
       </nav>
 
-      <Button text={ctaText} variant="outline" />
+<Button text={ctaText} variant="outline" onClick={onOpenModal} />
     </header>
   );
 }
