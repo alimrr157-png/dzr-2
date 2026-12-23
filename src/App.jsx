@@ -1,3 +1,4 @@
+import ContactForm from "./components/ContactForm/ContactForm";
 import { useState } from "react";
 import Modal from "./components/modal/modal";
 import modalStyles from "./components/Modal/modal.module.css";
@@ -60,6 +61,7 @@ function App() {
       />
 
       <InfoBlock sectionTitle="Популярные модели" items={cars} />
+      <ContactForm />
 
       <Footer
         copyright="© 2026 APEX MOTORS. Все права защищены."
